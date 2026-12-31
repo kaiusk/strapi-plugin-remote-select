@@ -64,7 +64,7 @@ export default function RemoteSelect({
         ? { preset: selectConfiguration.preset, mapping: selectConfiguration.mapping }
         : { fetch: selectConfiguration.fetch, mapping: selectConfiguration.mapping };
 
-      const res = await fetch('/remote-select/options-proxy', {
+      const res = await fetch(window.strapi.backendURL + '/remote-select/options-proxy', {
         method: 'POST',
         body: JSON.stringify(body),
         headers: {
