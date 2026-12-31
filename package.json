@@ -56,6 +56,7 @@
     "dist"
   ],
   "scripts": {
+    "prepare": "strapi-plugin build",
     "build": "strapi-plugin build",
     "watch": "strapi-plugin watch",
     "watch:link": "strapi-plugin watch:link",
@@ -110,6 +111,6 @@
     "url": "https://github.com/dmitriy-nz/strapi-plugin-remote-select.git"
   },
   "engines": {
-    "node": ">=18.0.0 <=20.x.x"
+    "node": ">=20.0.0 <=24.x.x"
   }
 }
